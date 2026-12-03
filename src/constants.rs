@@ -11,7 +11,7 @@ use std::time::Duration;
 
 /// Timeout of the short endpoint calls: the checks (/models, /api/tags,
 /// /api/ps, /api/show) and the Ollama eject.
-pub(crate) const CHECK_TIMEOUT: Duration = Duration::from_secs(5);
+pub(crate) const CHECK_TIMEOUT: Duration = Duration::from_secs(15);
 
 /// Timeout of the OAuth token request.
 pub(crate) const OAUTH_TIMEOUT: Duration = Duration::from_secs(10);
